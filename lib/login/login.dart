@@ -17,12 +17,11 @@ class LoginPage extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              // 🔹 Logo di tengah atas
               Center(
                 child: Image.asset(
-                  'images/login-security.png',
-                  width: 200,
-                  height: 200,
+                  'images/password.png',
+                  width: 100,
+                  height: 100,
                   fit: BoxFit.contain,
                 ),
               ),
@@ -96,7 +95,6 @@ class LoginPage extends StatelessWidget {
                 width: double.infinity,
                 child: ElevatedButton(
                   onPressed: () {
-                    // TODO: aksi login
                     final name = nameController.text;
                     ScaffoldMessenger.of(context).showSnackBar(
                       SnackBar(content: Text('Selamat datang, $name!')),
