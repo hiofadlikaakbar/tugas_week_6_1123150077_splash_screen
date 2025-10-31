@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+// splash screen 1 untuk back dan 3 untuk lanjut ke halaman berikutnya
+import 'splash_screen_1.dart';
 import 'splash_screen_3.dart';
 
 class SplashScreen2 extends StatelessWidget {
@@ -12,6 +14,24 @@ class SplashScreen2 extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            Align(
+              alignment: Alignment.topLeft,
+              child: IconButton(
+                icon: const Icon(
+                  Icons.chevron_left,
+                  size: 32,
+                  color: Colors.orange,
+                ),
+                onPressed: () {
+                  Navigator.pushReplacement(
+                    context,
+                    MaterialPageRoute(
+                      builder: (context) => const SplashScreen1(),
+                    ),
+                  );
+                },
+              ),
+            ),
             Container(
               width: 250,
               height: 250,

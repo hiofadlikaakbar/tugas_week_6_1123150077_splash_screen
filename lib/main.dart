@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import "screen/splash_screen_1.dart"; // tambahkan ini
+import "screen/splash_screen_1.dart";
 
 void main() {
   runApp(const MyApp());

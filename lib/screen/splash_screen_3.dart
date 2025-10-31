@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'splash_screen_2.dart'; // pastikan file ini ada
+import 'package:splash_screen/login/login.dart';
+import 'splash_screen_2.dart';
 
 class SplashScreen3 extends StatelessWidget {
   const SplashScreen3({super.key});
@@ -99,9 +100,14 @@ class SplashScreen3 extends StatelessWidget {
 
             const SizedBox(height: 40),
 
-            // Tombol Mulai (menuju ke halaman login nanti)
+            // Tombol ke halaman login
             ElevatedButton(
-              onPressed: () {},
+              onPressed: () {
+                Navigator.pushReplacement(
+                  context,
+                  MaterialPageRoute(builder: (context) => const LoginPage()),
+                );
+              },
               style: ElevatedButton.styleFrom(
                 backgroundColor: Colors.orange,
                 padding: const EdgeInsets.symmetric(

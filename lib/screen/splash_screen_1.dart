@@ -12,7 +12,6 @@ class SplashScreen1 extends StatelessWidget {
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            // Lingkaran oranye dengan gambar PNG di tengah
             Container(
               width: 250,
               height: 250,
